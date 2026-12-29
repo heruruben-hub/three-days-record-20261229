@@ -1,4 +1,4 @@
-"""Three Days, One Record - day 1 entry.
+"""Three Days, One Record - day 1 of 3 entry.
 
 Writes the the_record text returned by runbynobody.com after day 1,
 word for word, to /output/entry.txt.
